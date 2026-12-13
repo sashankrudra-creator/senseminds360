@@ -1,0 +1,27 @@
+# Python virtual environments & bytecode
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Local SQLite databases & runtime buffers
+*.db
+*.db-wal
+*.db-shm
+*.sqlite
+*.sqlite3
+conflict_review.jsonl
+*.log
+
+# Environment secrets & TLS keys/certificates
+.env
+.env.*
+*.key
+*.pem
+*.crt
+
+# IDE / internal runtime folders
+.github/modernize/
+.vscode/
+.idea/
